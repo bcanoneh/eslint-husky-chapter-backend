@@ -1,6 +1,11 @@
+// NestJs imports
 import { Module } from '@nestjs/common';
-import { AppController } from './app.controller';
-import { AppService } from './app.service';
+
+// Thirdy-party imports
+
+// Custom imports
+import { AppController } from '@src/app.controller';
+import { AppService } from '@src/app.service';
 
 @Module({
   imports: [],
